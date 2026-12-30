@@ -1,12 +1,10 @@
 module github.com/bakhod1r/alx/fasthttp
 
-go 1.22
-
-
+go 1.25.0
 
 require (
 	github.com/bakhod1r/alx v0.1.0
-	github.com/valyala/fasthttp v1.73.0
+	github.com/valyala/fasthttp v1.71.0
 )
 
 require (
